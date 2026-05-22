@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Node.js / React
+node_modules/
+frontend/node_modules/
+backend/dist/
+.eslintcache
+
+# YOLO / ML models
+yolov8n.pt
+backend/model/custom_yolo.pt
+runs/
+
+# Datasets (large files / local data)
+dataset/
+
+# OS specific
+.DS_Store
+Thumbs.db
