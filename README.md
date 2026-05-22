@@ -1,4 +1,4 @@
-# SortEdu - Game Sorting Buah Interaktif Real-time 🍌🍅🍏
+# SortEdu - POLITEKNIK ELEKTRONIKA NEGERI SURABAYA
 
 SortEdu adalah aplikasi web edukasi interaktif yang dirancang khusus untuk anak-anak dengan gangguan motorik. Menggunakan webcam dan sistem AI **YOLOv8** untuk deteksi objek secara real-time, anak-anak dapat bermain sambil melatih koordinasi motorik kasar dan spasial melalui game menyortir buah yang menyenangkan.
 
